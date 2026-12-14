@@ -1,0 +1,6 @@
+{
+  "name": "OPEN WORLD: UNTAMED",
+  "description": "森・川・湖が広がるリアルな大自然で生き延びる3Dオープンワールド・サバイバルゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
